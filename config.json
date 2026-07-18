@@ -1,0 +1,4 @@
+   {
+     "task_name": "test_logs_pull",
+     "source": "airflow"
+   }
